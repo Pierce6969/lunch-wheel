@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>午餐命運轉盤</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="page">
+    <h1>🍱 午餐命運轉盤</h1>
+    <p class="subtitle">不知道吃什麼？交給命運決定！</p>
+
+    <div class="wheel-area">
+      <div class="pointer"></div>
+      <canvas id="wheel" width="360" height="360"></canvas>
+    </div>
+
+    <button id="spinBtn">開始轉盤</button>
+
+    <div id="result" class="result">今天吃什麼呢？</div>
+
+    <div class="menu-box">
+      <h2>自訂午餐菜單</h2>
+      <p>用逗號或換行分隔餐點</p>
+
+      <textarea id="foodInput">炸雞腿便當, 排骨便當, 控肉飯, 燒臘便當, 健康低卡便當, 滷肉飯</textarea>
+
+      <button id="updateBtn">更新轉盤</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
